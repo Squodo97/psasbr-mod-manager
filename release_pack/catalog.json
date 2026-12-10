@@ -11,32 +11,26 @@
       "description": "Replaces Nathan Drake (c0-c3, equipment, portraits, HUD icon) with Albert Wesker, plus optional character & announcer voice lines.",
       "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/drake_wesker.zip",
       "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/drake_wesker.png",
-      "sha256": "0e334a1063e9be6863a7f6a6c7e64f44669c5625d584259c5f53433b957f2475",
+      "sha256": "5231e986c18e2f48c07105907e758e4c42f2423a3d2d6d06b1f0e7696fe92ce4",
       "size_bytes": 30409548,
       "components": [
         {
           "id": "models_tex",
           "name": "Models & Textures (99 files)",
           "description": "Wesker c0-c3 meshes, hair, and equipment models/textures.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         },
         {
           "id": "ui_portraits",
           "name": "Portraits, Roster Icon & HUD Face (10 files)",
           "description": "CSS portraits (c0-c3), loadscreen portraits, roster icon, and in-game HUD icon.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         },
         {
           "id": "voice_bnk",
           "name": "Wesker Voice & Merged Announcer Lines",
           "description": "Character voice bank (dravo-drake) + 4 merged announcer slots in front_end_vo.eng.bnk.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         }
       ]
     },
@@ -50,16 +44,14 @@
       "description": "Swaps Nariko Costume 0 (c0) and Goddess meshes/textures to Crimson Viper.",
       "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/nariko_cviper.zip",
       "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/nariko_cviper.png",
-      "sha256": "bb873776c4097b87d4ae65e162eea27da79091b73f056b36dd72faa10e3634b6",
+      "sha256": "52f24a8740c117938ddc921dc45b698e69494d1e2e643202d4aae4bcff93a3a1",
       "size_bytes": 6597182,
       "components": [
         {
           "id": "models_tex",
           "name": "C. Viper c0 Models & Textures (18 files)",
           "description": "8 CSKN meshes (c0 + Goddess) and 10 CTXR textures.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         }
       ]
     },
@@ -73,24 +65,20 @@
       "description": "Replaces Isaac Clarke Costume 1 (c1) with Halo's Master Chief + CSS portrait.",
       "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/isaac_masterchief.zip",
       "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/isaac_masterchief.png",
-      "sha256": "2a781f2869ab0a5c5525443768ae6c0f5b00ab601a33ea01a1307196eab343d6",
+      "sha256": "ceab5c26f2ed334ab99e72a07994a51989288a49b9a1060de3cf127a8e8f2413",
       "size_bytes": 11282181,
       "components": [
         {
           "id": "models_tex",
           "name": "Master Chief c1 Models & Textures (28 files)",
           "description": "4 CSKN meshes (p0-p3) and 24 CTXR armor textures.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         },
         {
           "id": "portrait",
           "name": "CSS Portrait (char_sbi_c1.ctxr)",
           "description": "Character Select portrait for Isaac Costume 1.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         }
       ]
     },
@@ -104,40 +92,32 @@
       "description": "Adds Ape Escape's Specter as a brand-new 4th costume slot (c3) on Spike with zero EBOOT patches, 4 color palettes, AE2 portraits, and an Option A custom HUD face icon.",
       "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/spike_c3_specter.zip",
       "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/spike_c3_specter.png",
-      "sha256": "9701760ebbb3f67342ee73de2b686a4975764f54441a1008fea7debcbb0a2e5a",
-      "size_bytes": 3393863,
+      "sha256": "ed4065f04379afa20936aa750ce63fe8a5047c1978f3ccf67c32be6d124abb25",
+      "size_bytes": 20627215,
       "components": [
         {
           "id": "base_c3",
           "name": "Base Specter c3 Slot (Zero-EBOOT)",
-          "description": "Unlocks Spike Costume 4, registers frontend.csmo portrait, stages Royal Purple Specter model/textures, and merges spike_char_setup.psarc.",
-          "default_enabled": true,
-          "requires_char_setup": true,
-          "char_setup_psarc": "spike_char_setup.psarc"
+          "description": "Unlocks Spike Costume 4, registers frontend.csmo portrait, and bundles all required Specter c3 meshes, textures, animations, and voice banks directly into patch.psarc.",
+          "default_enabled": true
         },
         {
           "id": "alt_colors",
           "name": "Alternate Colors p1-p3 & Matching CSS Swatches",
           "description": "p1 AE2 Crimson, p2 Golden Emperor, p3 Dark Specter + recolored eyes and colorvariants swatches.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         },
         {
           "id": "portraits",
           "name": "AE2 Specter CSS & Loadscreen Portraits",
           "description": "Official Ape Escape 2 Specter render for Character Select and VS Loadscreen.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         },
         {
           "id": "hud_option_a",
           "name": "Option A Custom HUD Face Icon (Zero-EBOOT)",
           "description": "Displays Specter's HUD face icon on Spike c3 while keeping Spike's retail HUD icon on c0-c2.",
-          "default_enabled": true,
-          "requires_char_setup": false,
-          "char_setup_psarc": ""
+          "default_enabled": true
         }
       ]
     }
