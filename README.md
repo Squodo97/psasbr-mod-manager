@@ -23,6 +23,7 @@ A standalone Windows tool for combining character model swaps, brand-new Slot 4 
 | **C. Viper → Nariko** | Nariko (`c0` & Goddess) | C. Viper `c0` and Goddess models & textures |
 | **Master Chief → Isaac (`sbi`)** | Isaac Clarke (`c1`) | Master Chief `c1` meshes/textures & CSS portrait |
 | **Specter → Spike Slot 4 (`c3`)** | Spike (new `c3` slot) | Standalone zero-EBOOT 4th costume slot (no disc/USRDIR files required), `p1`–`p3` alternate color palettes + matching CSS swatches, Ape Escape 2 portraits, Option A custom HUD face icon |
+| **Jetstream Sam → Raiden Slot 4 (`c3`)** | Raiden (new `c3` slot) | Standalone zero-EBOOT Unmasked Jetstream Sam 4th costume slot, isolated red Murasama blade, `p1`–`p3` alternate color palettes + matching CSS swatches, official-render CSS & VS Load portraits |
 
 ---
 
