@@ -120,6 +120,33 @@
           "default_enabled": true
         }
       ]
+    },
+    {
+      "id": "raiden_c3_jetstreamsam",
+      "name": "Jetstream Sam -> Raiden Slot 4 (c3)",
+      "character": "Raiden",
+      "slot": "c3 (New 4th Slot)",
+      "version": "1.0.0",
+      "author": "Custom PS3 Tier-1 Build",
+      "description": "Adds Metal Gear Rising's Jetstream Sam (Unmasked) as a brand-new 4th costume slot (c3) on Raiden with zero EBOOT patches, isolated red Murasama blade, 4 color palettes, and official-render CSS & VS Load portraits.",
+      "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/raiden_c3_jetstreamsam.zip",
+      "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/raiden_c3_jetstreamsam.png",
+      "sha256": "8bd041924ed69054faee09e6e116e74993a3075a78f6ed611509e787f3b74886",
+      "size_bytes": 23536463,
+      "components": [
+        {
+          "id": "base_c3",
+          "name": "Base Jetstream Sam c3 + Red Murasama Blade & Portraits (Zero-EBOOT)",
+          "description": "Unlocks Raiden Costume 4, registers frontend.csmo portrait, stages Unmasked Sam + Murasama red blade, and copies only missing Raiden disc assets into patch.psarc.",
+          "default_enabled": true
+        },
+        {
+          "id": "alt_colors",
+          "name": "Alternate Colors p1-p3 & Matching CSS Swatches",
+          "description": "p1 Murasama Crimson, p2 White Cyborg / Raiden Homage, p3 Gold Suit & Obsidian Arm + matching colorvariants swatches.",
+          "default_enabled": true
+        }
+      ]
     }
   ]
 }
