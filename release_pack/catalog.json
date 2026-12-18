@@ -147,6 +147,39 @@
           "default_enabled": true
         }
       ]
+    },
+    {
+      "id": "sbi_c3_gordonfreeman",
+      "name": "Gordon Freeman -> Isaac (sbi) Slot 4 (c3)",
+      "character": "Sbi (Isaac)",
+      "slot": "c3 (New 4th Slot)",
+      "version": "1.0.0",
+      "author": "Custom PS3 Tier-1 Build",
+      "description": "Adds Half-Life's Gordon Freeman as a brand-new 4th costume slot (c3) on Isaac Clarke with zero EBOOT patches, 4 HEV suit palettes, custom CSS/VS Load portraits, and an Option A custom HUD face icon.",
+      "zip_url": "https://github.com/Squodo97/psasbr-mod-manager/releases/download/mods-v1/sbi_c3_gordonfreeman.zip",
+      "thumbnail_url": "https://raw.githubusercontent.com/Squodo97/psasbr-mod-manager/main/release_pack/thumbs/sbi_c3_gordonfreeman.png",
+      "sha256": "08aa0883acd8a3ee9022a069bd23b01d0b8bcd63d57ba84c774a959773472270",
+      "size_bytes": 27123008,
+      "components": [
+        {
+          "id": "base_c3",
+          "name": "Base Gordon Freeman c3 Slot & Portraits (Zero-EBOOT)",
+          "description": "Unlocks Isaac Costume 4, registers frontend.csmo portrait, stages Classic Orange HEV Gordon Freeman + CSS/VS Load portraits, and copies only missing Isaac base assets into patch.psarc.",
+          "default_enabled": true
+        },
+        {
+          "id": "alt_colors",
+          "name": "Alternate HEV Colors p1-p3 & Matching CSS Swatches",
+          "description": "p1 Black Mesa Security Blue, p2 Opposing Force Olive/Tactical, p3 Carbon/Crimson HEV + matching colorvariants swatches.",
+          "default_enabled": true
+        },
+        {
+          "id": "hud_option_a",
+          "name": "Option A Custom HUD Face Icon (Zero-EBOOT)",
+          "description": "Displays Gordon Freeman's HUD face icon on Isaac c3 while keeping Isaac's retail HUD icon on c0-c2.",
+          "default_enabled": true
+        }
+      ]
     }
   ]
 }
